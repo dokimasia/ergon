@@ -136,18 +136,18 @@ func (Producer) Options() language.Options {
 				},
 				CodeQL: workflow.Action{
 					Uses:    "github/codeql-action",
-					Commit:  "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-					Release: "v4.39.1",
+					Commit:  "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
+					Release: "v4.39.4",
 				},
 				DependencyReview: workflow.Action{
 					Uses:    "actions/dependency-review-action",
-					Commit:  "a1d282b36b6f3519aa1f3fc636f609c47dddb294",
-					Release: "v5.0.0",
+					Commit:  "bbc44d14a204704ccc493733616cd1e93a0321ec",
+					Release: "v5.0.1",
 				},
 				Scorecard: workflow.Action{
 					Uses:    "ossf/scorecard-action",
-					Commit:  "fa7117db83c52d787ae5a89f350999701505d78e",
-					Release: "v2.5.0",
+					Commit:  "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
+					Release: "v2.6.0",
 				},
 				UploadArtifact: workflow.Action{
 					Uses:    "actions/upload-artifact",
@@ -166,8 +166,8 @@ func (Producer) Options() language.Options {
 				},
 				CreateGitHubAppToken: workflow.Action{
 					Uses:    "actions/create-github-app-token",
-					Commit:  "64ab729a6294000f5aa4a4bc0b73d1f32bc45510",
-					Release: "v3.3.0",
+					Commit:  "f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
+					Release: "v3.4.0",
 				},
 				Attest: workflow.Action{
 					Uses:    "actions/attest",

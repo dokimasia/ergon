@@ -39,7 +39,7 @@
     {
       "path": ".github/workflows/baseline.yml",
       "producer": "github",
-      "sha256": "ed9bddd96e5f913127d61535451cea1550d0ca0994c7f3ca411974bb67f01d15"
+      "sha256": "7fd5c9561dc51c492e888ac0d675b040926e43ce932dea4f38cee9b227a6fd48"
     },
     {
       "path": ".github/workflows/ci.yml",
@@ -49,7 +49,7 @@
     {
       "path": ".github/workflows/codeql.yml",
       "producer": "github",
-      "sha256": "e67384326c9ba0c296dbda490c4a18ef6cb3fc685490ee155eb8c5950afe685e"
+      "sha256": "5fe39167c85f44700d7aaae2aa11802b7ce76d392931076acfebb39347278253"
     },
     {
       "path": ".github/workflows/nightly.yml",
@@ -64,12 +64,12 @@
     {
       "path": ".github/workflows/security.yml",
       "producer": "github",
-      "sha256": "58f75b29e599bfa4c18b96f8f44867b8459b1d0849b9e2deecd31fea4fd40db5"
+      "sha256": "c6941a7afed6f7987e298d2e6172cc68af8a81664c3c470cad1b21db2b2612b2"
     },
     {
       "path": ".github/workflows/version.yml",
       "producer": "github",
-      "sha256": "0a01a896e196d1a3568fd8f66b421e4a73140dbdba99b1e8f8927dd48370d7c3"
+      "sha256": "1f919fe6ec8c5710044fe5f1b2c891349b6ffea9027c5660a50487d4d238079e"
     },
     {
       "path": "Makefile",
@@ -87,20 +87,20 @@
     "github.ci.actions.checkout.commit": "3d3c42e5aac5ba805825da76410c181273ba90b1",
     "github.ci.actions.checkout.release": "v7.0.1",
     "github.ci.actions.checkout.uses": "actions/checkout",
-    "github.ci.actions.codeql.commit": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-    "github.ci.actions.codeql.release": "v4.39.1",
+    "github.ci.actions.codeql.commit": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
+    "github.ci.actions.codeql.release": "v4.39.4",
     "github.ci.actions.codeql.uses": "github/codeql-action",
-    "github.ci.actions.create-github-app-token.commit": "64ab729a6294000f5aa4a4bc0b73d1f32bc45510",
-    "github.ci.actions.create-github-app-token.release": "v3.3.0",
+    "github.ci.actions.create-github-app-token.commit": "f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
+    "github.ci.actions.create-github-app-token.release": "v3.4.0",
     "github.ci.actions.create-github-app-token.uses": "actions/create-github-app-token",
-    "github.ci.actions.dependency-review.commit": "a1d282b36b6f3519aa1f3fc636f609c47dddb294",
-    "github.ci.actions.dependency-review.release": "v5.0.0",
+    "github.ci.actions.dependency-review.commit": "bbc44d14a204704ccc493733616cd1e93a0321ec",
+    "github.ci.actions.dependency-review.release": "v5.0.1",
     "github.ci.actions.dependency-review.uses": "actions/dependency-review-action",
     "github.ci.actions.download-artifact.commit": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
     "github.ci.actions.download-artifact.release": "v8.0.2",
     "github.ci.actions.download-artifact.uses": "actions/download-artifact",
-    "github.ci.actions.scorecard.commit": "fa7117db83c52d787ae5a89f350999701505d78e",
-    "github.ci.actions.scorecard.release": "v2.5.0",
+    "github.ci.actions.scorecard.commit": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
+    "github.ci.actions.scorecard.release": "v2.6.0",
     "github.ci.actions.scorecard.uses": "ossf/scorecard-action",
     "github.ci.actions.upload-artifact.commit": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
     "github.ci.actions.upload-artifact.release": "v7.0.2",
