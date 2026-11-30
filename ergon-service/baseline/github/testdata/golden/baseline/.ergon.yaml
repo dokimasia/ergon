@@ -36,19 +36,19 @@ github:
       # upload-sarif uploads the results of the Scorecard.
       codeql:
         uses: github/codeql-action
-        commit: 9b3254085494b55a0f7c4c2b3d2d52cc712ce370
-        release: v4.39.1
+        commit: 1bd86f2fdb4b86187fa4059f16f31a3202acc9ea
+        release: v4.39.4
       # The action that reviews the dependencies that a pull request changes, in the job
       # dependency-review of security.yml.
       dependency-review:
         uses: actions/dependency-review-action
-        commit: a1d282b36b6f3519aa1f3fc636f609c47dddb294
-        release: v5.0.0
+        commit: bbc44d14a204704ccc493733616cd1e93a0321ec
+        release: v5.0.1
       # The action of the OpenSSF Scorecard, in the weekly job scorecard of security.yml.
       scorecard:
         uses: ossf/scorecard-action
-        commit: fa7117db83c52d787ae5a89f350999701505d78e
-        release: v2.5.0
+        commit: 23f22cd43608bae7a1f1fa2603d7314dee9538a5
+        release: v2.6.0
       # The action that uploads the publish plan of the job select-mode and the artifacts of the job
       # pack of release.yml.
       upload-artifact:
@@ -77,8 +77,8 @@ github:
       # of nightly.yml such as propose-spec writes its pull requests with the token.
       create-github-app-token:
         uses: actions/create-github-app-token
-        commit: 64ab729a6294000f5aa4a4bc0b73d1f32bc45510
-        release: v3.3.0
+        commit: f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        release: v3.4.0
       # The action that attests the assets of a release with SLSA build provenance in the job pack
       # of release.yml, which GitHub stores in its attestation API.
       attest:

@@ -68,11 +68,11 @@
     },
     "common.tools.commitlint.version": "0.12.0",
     "common.tools.rumdl.sha256": {
-      "darwin/arm64": "bc62f4176dd9257547c939fa152b535b6f393365acd352fcfd94e5e19a792bb4",
-      "linux/amd64": "6c90c398f04c11a09dcbd2da08bdaa6d53d9b14393e3cd32dbdf4da5620eec5c",
-      "windows/amd64": "72ed0bd3912560758cfc66cb439a2804755a858573e605cd3d1e65e8aa79d2a1"
+      "darwin/arm64": "7caeb6c0264970479c0c0185c936463255b7b6048e675a647dfbebab337f91fe",
+      "linux/amd64": "47acba7706ff7a57aa38ecacde5953dacd411feca4d36e2d6c994b1a33253ec4",
+      "windows/amd64": "ff40c7b64f8c67e5a39d5734837d2fc9984c0da436e4cc79bb72a08cea413b2d"
     },
-    "common.tools.rumdl.version": "0.3.0"
+    "common.tools.rumdl.version": "0.3.5"
   },
   "answers": {
     "name": "demo",

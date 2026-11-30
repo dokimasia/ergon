@@ -46,7 +46,7 @@ jobs:
           persist-credentials: false
       - name: Set up Go
         if: "inputs.language == 'go' && hashFiles(inputs.files) != ''"
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           cache-dependency-path: "**/go.sum"
           go-version-file: go.work
@@ -55,11 +55,11 @@ jobs:
         run: |
           echo "GOPRIVATE=$(go list -m -f '{{.Path}}' | paste -sd , -)" >> "$GITHUB_ENV"
       - if: hashFiles(inputs.files) != ''
-        uses: github/codeql-action/init@9b3254085494b55a0f7c4c2b3d2d52cc712ce370 # v4.39.1
+        uses: github/codeql-action/init@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
         with:
           languages: ${{ inputs.language }}
           build-mode: ${{ inputs.build-mode }}
       - if: hashFiles(inputs.files) != ''
-        uses: github/codeql-action/analyze@9b3254085494b55a0f7c4c2b3d2d52cc712ce370 # v4.39.1
+        uses: github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
         with:
           category: /language:${{ inputs.language }}

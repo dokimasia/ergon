@@ -60,17 +60,17 @@
     {
       "path": ".github/workflows/baseline.yml",
       "producer": "github",
-      "sha256": "ed9bddd96e5f913127d61535451cea1550d0ca0994c7f3ca411974bb67f01d15"
+      "sha256": "7fd5c9561dc51c492e888ac0d675b040926e43ce932dea4f38cee9b227a6fd48"
     },
     {
       "path": ".github/workflows/ci.yml",
       "producer": "github",
-      "sha256": "ca5582534e1ca7a560fdc6ca23ae1ad1917ba2fe20338b3d4fc5361a4208dc1d"
+      "sha256": "eb5546133b2dfc92dea9e9c552c0929148ff726b61dee484e7806a8cf3693f65"
     },
     {
       "path": ".github/workflows/codeql.yml",
       "producer": "github",
-      "sha256": "523c9b7e157ccbf3007c8c9aa4ace7f3ded0cd24b990df4e9a4c8651ccdedc89"
+      "sha256": "b91522a77f6a8252d8362a601f3356715447327834f7388473ba51682901db07"
     },
     {
       "path": ".github/workflows/nightly.yml",
@@ -80,17 +80,17 @@
     {
       "path": ".github/workflows/release.yml",
       "producer": "github",
-      "sha256": "56d0be0cfcf5ef85b80e1bf744769005dd874fa73288f615e77d0c85d5948da1"
+      "sha256": "a9a184029a2c88a2bcb04c656f7592bad113ff540642f8c2ded22841ffddfa78"
     },
     {
       "path": ".github/workflows/security.yml",
       "producer": "github",
-      "sha256": "aea518eeab732e7efbc68957cc691bf8b4433ec6b2e690457e65fbc738248d76"
+      "sha256": "bdae8ae6b891ae36011689c1bc1e748b15a36a7b191e0561c190f544eb6601f1"
     },
     {
       "path": ".github/workflows/version.yml",
       "producer": "github",
-      "sha256": "fe2619a747204ae5c60dcbc99bca0eaf96153060634a4fd462e5f506cc0aaff6"
+      "sha256": "400f94d0d14855fcbf79f8d52728a0abf8eff0830bef985ab74c59eac1037acb"
     },
     {
       "path": ".gitignore",
@@ -162,11 +162,11 @@
     },
     "common.tools.commitlint.version": "0.12.0",
     "common.tools.rumdl.sha256": {
-      "darwin/arm64": "bc62f4176dd9257547c939fa152b535b6f393365acd352fcfd94e5e19a792bb4",
-      "linux/amd64": "6c90c398f04c11a09dcbd2da08bdaa6d53d9b14393e3cd32dbdf4da5620eec5c",
-      "windows/amd64": "72ed0bd3912560758cfc66cb439a2804755a858573e605cd3d1e65e8aa79d2a1"
+      "darwin/arm64": "7caeb6c0264970479c0c0185c936463255b7b6048e675a647dfbebab337f91fe",
+      "linux/amd64": "47acba7706ff7a57aa38ecacde5953dacd411feca4d36e2d6c994b1a33253ec4",
+      "windows/amd64": "ff40c7b64f8c67e5a39d5734837d2fc9984c0da436e4cc79bb72a08cea413b2d"
     },
-    "common.tools.rumdl.version": "0.3.0",
+    "common.tools.rumdl.version": "0.3.5",
     "github.ci.actions.attest.commit": "1e69f48acb82d1966a394da916b4c1698aa569d6",
     "github.ci.actions.attest.release": "v4.2.2",
     "github.ci.actions.attest.uses": "actions/attest",
@@ -176,20 +176,20 @@
     "github.ci.actions.checkout.commit": "3d3c42e5aac5ba805825da76410c181273ba90b1",
     "github.ci.actions.checkout.release": "v7.0.1",
     "github.ci.actions.checkout.uses": "actions/checkout",
-    "github.ci.actions.codeql.commit": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-    "github.ci.actions.codeql.release": "v4.39.1",
+    "github.ci.actions.codeql.commit": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
+    "github.ci.actions.codeql.release": "v4.39.4",
     "github.ci.actions.codeql.uses": "github/codeql-action",
-    "github.ci.actions.create-github-app-token.commit": "64ab729a6294000f5aa4a4bc0b73d1f32bc45510",
-    "github.ci.actions.create-github-app-token.release": "v3.3.0",
+    "github.ci.actions.create-github-app-token.commit": "f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
+    "github.ci.actions.create-github-app-token.release": "v3.4.0",
     "github.ci.actions.create-github-app-token.uses": "actions/create-github-app-token",
-    "github.ci.actions.dependency-review.commit": "a1d282b36b6f3519aa1f3fc636f609c47dddb294",
-    "github.ci.actions.dependency-review.release": "v5.0.0",
+    "github.ci.actions.dependency-review.commit": "bbc44d14a204704ccc493733616cd1e93a0321ec",
+    "github.ci.actions.dependency-review.release": "v5.0.1",
     "github.ci.actions.dependency-review.uses": "actions/dependency-review-action",
     "github.ci.actions.download-artifact.commit": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
     "github.ci.actions.download-artifact.release": "v8.0.2",
     "github.ci.actions.download-artifact.uses": "actions/download-artifact",
-    "github.ci.actions.scorecard.commit": "fa7117db83c52d787ae5a89f350999701505d78e",
-    "github.ci.actions.scorecard.release": "v2.5.0",
+    "github.ci.actions.scorecard.commit": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
+    "github.ci.actions.scorecard.release": "v2.6.0",
     "github.ci.actions.scorecard.uses": "ossf/scorecard-action",
     "github.ci.actions.upload-artifact.commit": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
     "github.ci.actions.upload-artifact.release": "v7.0.2",
@@ -225,8 +225,8 @@
       "race",
       "audit"
     ],
-    "go.ci.actions.setup-go.commit": "b7ad1dad31e06c5925ef5d2fc7ad053ef454303e",
-    "go.ci.actions.setup-go.release": "v7.0.0",
+    "go.ci.actions.setup-go.commit": "d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+    "go.ci.actions.setup-go.release": "v7.1.0",
     "go.ci.actions.setup-go.uses": "actions/setup-go",
     "go.ci.runners": [],
     "go.ci.steps": [],
@@ -244,7 +244,7 @@
       ]
     ],
     "go.homebrew.tap": "",
-    "go.lint.analyzers": "go.dokimi.dev/lint/golangci@v0.2.0",
+    "go.lint.analyzers": "go.dokimi.dev/lint/golangci@v0.3.0",
     "go.lint.cache-invalidation-interval": 7,
     "go.lint.plugins": {},
     "go.longtest.args": [
@@ -269,7 +269,7 @@
     "go.test.args": [
       "-count=1"
     ],
-    "go.tools.benchstat": "golang.org/x/perf/cmd/benchstat@v0.0.0-20261009192801-be2c69fb417e",
+    "go.tools.benchstat": "golang.org/x/perf/cmd/benchstat@v0.0.0-20261117185222-4febdb082b2c",
     "go.tools.cosign.sha256": {
       "darwin/amd64": "9d1e4abe2b6be279ed0d2ff706fde1ccd738747c834e3e6d44039c238867334f",
       "darwin/arm64": "9f9b8cd557cf2e5b3df3373a00baa005a86b02391e3e06dd0ce37b3a1533d3a4",
@@ -281,39 +281,39 @@
     "go.tools.dokimi-mutate-go": "go.dokimi.dev/mutate/cmd/dokimi-mutate-go@v0.3.0",
     "go.tools.golangci-lint": "github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0",
     "go.tools.goreleaser.sha256": {
-      "darwin/amd64": "164fce297e601ec00009e40d26858789b637335b5564bff2c99027b10d28bafe",
-      "darwin/arm64": "713192b46698ac10ed9275abf25c922a152ab8280c71ae58dc0ff46a33f60004",
-      "linux/amd64": "ebc3194ad1d1b1787614405285a0039665cd4c5bd3305215a1b201600f90630b",
-      "linux/arm64": "ef33741b684c9f62d6a21e7a3c8b051f139ea7b1d301693b67cc819c46226d53",
-      "windows/amd64": "67807490e909a37f58ef40b67601896d8d4da2411c9839221dae55732c243fe9",
-      "windows/arm64": "ff7a728ebdf86770d45c522f88b901e7fb3c06692b0d0c6a8a3a2c9bcf01b682"
+      "darwin/amd64": "8c7ac7f542f3048b2bd87bb49e2f189174087296beee99aad132d58e49660973",
+      "darwin/arm64": "c1423474ab35ab6d7669d87d403dc9ddebf6013a11d3de7309ba840765a19af1",
+      "linux/amd64": "a36d5d7d07a5e538e052cef2a9f93f1cd4af493cf5a3712b9177c1ebe360f0e7",
+      "linux/arm64": "cfce0afc7bcc14447df211cc10c0012cfc395646070bcf23e840b16cbce6d204",
+      "windows/amd64": "ef69177888fd7f4048a101f3cca8cc62a56b05b246201798fca5214304ba693d",
+      "windows/arm64": "77d4be0acc0ece90eb7a067c5b317824c2b99ad7f4636915af2b73f767230219"
     },
-    "go.tools.goreleaser.version": "2.19.0",
-    "go.tools.govulncheck": "golang.org/x/vuln/cmd/govulncheck@v1.9.0",
+    "go.tools.goreleaser.version": "2.20.3",
+    "go.tools.govulncheck": "golang.org/x/vuln/cmd/govulncheck@v1.10.0",
     "go.tools.syft.sha256": {
-      "darwin/amd64": "e2e5831cbabaec9a36fe65c34755c1113982c842a685edce3ce0b54a0ded8003",
-      "darwin/arm64": "1217c258bd5eb91ef3189cf22a82e02f9cac07e4ce934350f428e93aff674625",
-      "linux/amd64": "bb65249542db5fedeeb4d3f9b018b75e7264dbfbbb10486f044581a92f90490d",
-      "linux/arm64": "929bd163db2d7cd2255d3bcb8967208079813d7b46b0c952f7b794d8e2c7d304",
-      "windows/amd64": "ada4c9b93af575f479ce80fce6629897272a2d41f300a14bc49bace020767ca2",
-      "windows/arm64": "f52f7796e41e4d1ae511c228c99239fd09887077336dcb7a8c2aa7046ed7c816"
+      "darwin/amd64": "73c6100bc43fbcc1c99aed3428d859c6289c4076be7e296dde7e427324c15908",
+      "darwin/arm64": "38afbcc03a9d9afac2d7572432fd2c435e051e03930582ea90f4710ffb515224",
+      "linux/amd64": "ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b",
+      "linux/arm64": "8efe605309c98798e1ee0cffdcf8c05ca26819b4cd44c0b03650f1e963e9bdb6",
+      "windows/amd64": "0a10e03ffd124c304fd7e7491262dba2e5f68eb12378b106d7525146675b2e3a",
+      "windows/arm64": "7f3cace29c2a7d2478de834aaa42663b8dbf82c9e8abc6a0917b437584ea54e1"
     },
-    "go.tools.syft.version": "1.55.0",
+    "go.tools.syft.version": "1.57.2",
     "go.tools.upx.sha256": {
-      "linux/amd64": "402162aad30af47e60dbd767fb2e64ca394ace9727ba1f40283641f1d1b91657",
-      "linux/arm64": "a72d112c5970a904a31da0b9c84f919bc16b9a311787c12245508544a78c7d36",
-      "windows/amd64": "eabc6792a347d45e945be7748423e7868fd01b0d2bcaa2f4b1031fd71ff69bda"
+      "linux/amd64": "79cea8a50b6fa102d10c7b79a419cd77dead3cc2d78661de2dc5e5815dc505c1",
+      "linux/arm64": "2a4afa860ac7aa6968f88df7841823746e5d00ba56affdf9342c2f5254fb776f",
+      "windows/amd64": "d127996c76615e431be810e9c8d2910dbe3dd400600c5c0c50276fc5a17a9705"
     },
-    "go.tools.upx.version": "5.2.1",
+    "go.tools.upx.version": "5.3.0",
     "go.tools.zig.sha256": {
-      "darwin/amd64": "4f9a1c5269aa17ebda5e6d3c2b89d6cbf36f7d2b22a0306e9ab98f25f95529c6",
-      "darwin/arm64": "b607e9b9234790a008116ae5bdb71c6243b84b9fb42a53a9e70fde41c06c536a",
-      "linux/amd64": "1cbe9df9f27e6b78d14ccbca43b6703a404ef79ef1c463de901d7f088d4e2026",
-      "linux/arm64": "9e8d11661d4ae3bd57702a3832781e23ad151dde5798e16a5ccd503f65234ff8",
-      "windows/amd64": "b5663f69581dcf391293fbf16c06cb80d81d806545ce618b4d0bab7f0eb8c428",
-      "windows/arm64": "0a59d91fa1cb40cf068e9b0954434ce973500c7a2ea749f1e01af62cdab52d26"
+      "darwin/amd64": "9af07b20319fbd0c92ee46ad23e81d6a782b1aaea2cfb8dcbff35f1d2c7ddbb7",
+      "darwin/arm64": "75f1bc7a1e9852f17ec9a0c1895f767c4ec56d46bc8a834920eece1d0359dd8d",
+      "linux/amd64": "3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a",
+      "linux/arm64": "a1546d5646eb184437918d6635ca6b762a0e889eac09cef720ee7a1ed3fe7795",
+      "windows/amd64": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e",
+      "windows/arm64": "4789895bdb1e312a2ea73b2a7c0a0cc8d2ab62ba6976e834a7c54cf443377c15"
     },
-    "go.tools.zig.version": "0.17.0",
+    "go.tools.zig.version": "0.17.1",
     "license.ci.timeout": 10,
     "license.directories": [],
     "license.exclude": [],

@@ -50,15 +50,15 @@ func (Producer) Options() language.Options {
 		Tools: Tools{
 			UV: option.UV{Binary: option.Binary{
 				SHA256: map[option.Platform]string{
-					option.LinuxAMD64:   "f68d291c75783122dad58ab77def0e13f3233f358731db5d6d7e8715603b928f",
-					option.DarwinARM64:  "743f85035a1996ecb350659e01cd9faea9709829be09b1b4b03c73eaf3c9cd73",
-					option.WindowsAMD64: "a38b8d1902b7cfbc76b423ba1bb456f623f42064cdc72628b6075b89afd1019a",
+					option.LinuxAMD64:   "a7fbaff2b9a271d85c1bdb540941090fd1ce011797b4abeb48e4dcd39c2471d5",
+					option.DarwinARM64:  "5aeca67f2283f75235de40d0bd9c0a5bbc5fce23b6d48b3bf9fa1b2db08382ca",
+					option.WindowsAMD64: "edd61f7f5728a56cc62455386661860bdfc7bab65872f39b0c25bdcc1d8e1beb",
 				},
-				Version: "0.13.5",
+				Version: "0.13.9",
 			}},
-			Ruff:     "ruff@0.17.1",
-			Mypy:     "mypy@2.4.0",
-			Pytest:   "pytest@9.1.1",
+			Ruff:     "ruff@0.17.6",
+			Mypy:     "mypy@2.4.1",
+			Pytest:   "pytest@9.2.0",
 			PipAudit: "pip-audit@2.10.1",
 		},
 		Paths:    option.Paths{"."},

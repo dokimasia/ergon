@@ -6,16 +6,16 @@ python:
     # packages of PyPI of the section.
     uv:
       sha256:
-        darwin/arm64: 743f85035a1996ecb350659e01cd9faea9709829be09b1b4b03c73eaf3c9cd73
-        linux/amd64: f68d291c75783122dad58ab77def0e13f3233f358731db5d6d7e8715603b928f
-        windows/amd64: a38b8d1902b7cfbc76b423ba1bb456f623f42064cdc72628b6075b89afd1019a
-      version: 0.13.5
+        darwin/arm64: 5aeca67f2283f75235de40d0bd9c0a5bbc5fce23b6d48b3bf9fa1b2db08382ca
+        linux/amd64: a7fbaff2b9a271d85c1bdb540941090fd1ce011797b4abeb48e4dcd39c2471d5
+        windows/amd64: edd61f7f5728a56cc62455386661860bdfc7bab65872f39b0c25bdcc1d8e1beb
+      version: 0.13.9
     # The linter and the formatter of lint-python and fmt-python, with the rules of ruff.toml.
-    ruff: ruff@0.17.1
+    ruff: ruff@0.17.6
     # The type checker of lint-python, in its strictest mode, in the environment of the project.
-    mypy: mypy@2.4.0
+    mypy: mypy@2.4.1
     # The test runner of test-python, in the environment of the project.
-    pytest: pytest@9.1.1
+    pytest: pytest@9.2.0
     # The vulnerability scan of audit-python, over the packages of uv.lock.
     pip-audit: pip-audit@2.10.1
   # The paths that ruff and mypy check.
